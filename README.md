@@ -20,6 +20,60 @@
 - Mod loader: `NeoForge 21.1.219`
 - Modpack: `Create Lets Create v8`
 
+## Ручная установка / TLauncher
+
+Если CurseForge App не подходит, нужен любой лаунчер, который умеет запускать:
+
+```text
+Minecraft 1.21.1 + NeoForge 21.1.219
+```
+
+В лаунчере создай или выбери отдельную версию/профиль, например:
+
+```text
+Create
+```
+
+Папка этой версии должна быть отдельной, например:
+
+```text
+C:\Users\<USER>\AppData\Roaming\.minecraft\versions\Create
+```
+
+В эту папку должны попасть папки сборки:
+
+```text
+mods
+config
+kubejs
+resourcepacks
+shaderpacks
+options.txt
+```
+
+Итоговая структура должна выглядеть примерно так:
+
+```text
+Create
+├─ Create.json
+├─ mods
+├─ config
+├─ kubejs
+├─ resourcepacks
+├─ shaderpacks
+└─ options.txt
+```
+
+Проверка:
+
+- в `mods` должно быть около `313` `.jar` файлов;
+- среди модов должен быть `create-1.21.1-6.0.9.jar`;
+- версия игры должна быть именно `1.21.1`;
+- NeoForge должен быть именно `21.1.219`;
+- RAM нужно выставить `8-10 GB`.
+
+Если используешь TLauncher и у тебя уже есть подготовленная папка `Create`, просто выбери версию `Create` в списке версий и запускай её. Ник должен совпадать с whitelist на сервере.
+
 ## 2. Выделить память
 
 В настройках профиля выделить:
