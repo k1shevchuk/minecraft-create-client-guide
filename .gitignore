@@ -1,0 +1,14 @@
+.codex/
+*.zip
+*.7z
+*.rar
+*.jar
+*.log
+.env
+secrets.env
+data/
+backups/
+downloads/
+client-build/
+manual-test/
+
